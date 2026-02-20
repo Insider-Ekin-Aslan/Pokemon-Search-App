@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>P3 | RPG Creature Search App</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/rpg-awesome@0.2.0/css/rpg-awesome.min.css"
+    />
+  </head>
+  <body>
+    <main>
+      <img
+        id="logo"
+        src="https://cdn.freecodecamp.org/platform/universal/fcc_primary.svg"
+        alt="Logo"
+      />
+      <img
+        id="pokemon-logo"
+        src="https://upload.wikimedia.org/wikipedia/commons/9/98/International_Pok%C3%A9mon_logo.svg"
+        alt="Pokémon"
+      />
+      <h1>Search App</h1>
+      <section>
+        <p>Search for Pokémon Name or ID:</p>
+        <div class="search-box">
+          <input
+            type="text"
+            id="search-input"
+            placeholder="Lunaclaw"
+            required
+          /><button id="search-button">
+            <i class="ra ra-telescope"></i> Search
+          </button>
+        </div>
+        <p><span id="creature-name"></span><span id="creature-id"></span></p>
+        <p><span id="weight"></span> <span id="height"></span></p>
+        <div id="types"></div>
+        <div id="special"></div>
+        <div class="stats">
+          <span>HP <i class="ra ra-health"></i></span>
+          <span id="hp"></span>
+          <span>Attack <i class="ra ra-sword"></i></span>
+          <span id="attack"></span>
+          <span>Defense <i class="ra ra-shield"></i></span>
+          <span id="defense"></span>
+          <span>Special Attack <i class="ra ra-lightning-storm"></i></span>
+          <span id="special-attack"></span>
+          <span>Special Defense <i class="ra ra-heavy-shield"></i></span>
+          <span id="special-defense"></span>
+          <span>Speed <i class="ra ra-rabbit"></i></span>
+          <span id="speed"></span>
+        </div>
+      </section>
+    </main>
+    <script src="./script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,192 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  --white: #fff;
+  --blue: #1e90ff;
+  --dark-blue: #003a70;
+  --yellow: #ffcb05;
+  --dark-yellow: #c7a008;
+  --purple: #b103dd;
+  --red: #eb2705;
+
+  --fast: 0.2s;
+
+  background-color: var(--blue);
+  color: var(--white);
+  font-family: "Inter", sans-serif;
+  display: flex;
+  justify-content: center;
+  padding-top: 50px;
+}
+
+main {
+  width: 100%;
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+img {
+  max-width: 100%;
+}
+
+#logo {
+  height: 30px;
+}
+
+#pokemon-logo {
+  height: 50px;
+}
+
+section {
+  background-color: var(--white);
+  color: var(--dark-blue);
+  border-radius: 10px;
+  box-shadow: 10px 10px var(--dark-blue);
+  padding: 50px 10px;
+  transition:
+    box-shadow var(--fast),
+    translate var(--fast);
+  font-size: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+}
+
+section:hover {
+  translate: -1px -1px;
+  box-shadow: 14px 14px var(--dark-blue);
+}
+
+section:has(:active) {
+  translate: 2px 2px;
+}
+
+section.move {
+  animation: move var(--fast) ease 1;
+}
+
+section > * {
+  width: 100%;
+  max-width: 380px;
+}
+
+section > p:first-of-type {
+  text-align: center;
+}
+
+.search-box {
+  position: relative;
+  margin: auto;
+}
+
+#search-input,
+#search-button {
+  border: none;
+  outline: none;
+  padding: 5px 15px;
+  font: inherit;
+  border-radius: 50px;
+}
+
+#search-input {
+  background-color: var(--dark-blue);
+  color: var(--white);
+  display: block;
+  width: 100%;
+  margin: auto;
+}
+
+#search-input::placeholder {
+  color: var(--blue);
+}
+
+#search-button {
+  background-color: var(--yellow);
+  color: var(--dark-blue);
+  position: absolute;
+  top: 0;
+  right: 0;
+  box-shadow: inset 0 0 0 4px var(--dark-blue);
+  cursor: pointer;
+  transition: background-color var(--fast);
+}
+
+#search-button:active {
+  background-color: var(--dark-yellow);
+}
+
+section p:has(#creature-name) {
+  display: flex;
+  align-items: center;
+}
+
+#creature-name {
+  font-size: 35px;
+}
+
+#creature-id {
+  margin-left: 10px;
+  margin-top: 5px;
+  font-weight: 700;
+}
+
+section p:has(#weight) {
+  margin-top: -10px;
+  font-size: 16px;
+}
+
+#types {
+  display: flex;
+  gap: 10px;
+}
+
+#types span {
+  background-color: var(--red);
+  color: var(--white);
+  font-size: 14px;
+  text-transform: uppercase;
+  padding: 5px 10px;
+}
+
+#special p:first-of-type {
+  font-weight: 700;
+}
+
+#special p:last-of-type {
+  font-size: 16px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: auto 80px;
+  gap: 10px;
+  color: var(--white);
+}
+
+.stats span {
+  padding: 5px 10px;
+  background-color: var(--purple);
+}
+
+.stats span:nth-of-type(even) {
+  text-align: center;
+}
+
+@keyframes move {
+  50% {
+    transform: translate(2px, 2px);
+  }
+
+  100% {
+    transform: translate(0, 0);
+  }
+}

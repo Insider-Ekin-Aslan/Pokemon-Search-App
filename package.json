@@ -1,0 +1,9 @@
+{
+  "name": "pokemon-search-app",
+  "version": "1.0.0",
+  "description": "Simple Pokémon search app.",
+  "scripts": {
+    "start": "http-server -p 80"
+  },
+  "author": "Ekin Aslan"
+}
